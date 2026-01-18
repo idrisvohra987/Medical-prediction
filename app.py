@@ -7,7 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1HxmSKrGcqTWcRFTyaOpq2rZ4bp2YFSkC
 """
 
-!pip install streamlit
+
 
 import numpy as np
 import joblib
