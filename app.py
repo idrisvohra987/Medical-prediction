@@ -26,7 +26,7 @@ Heart_rate = st.number_input("Patient's Heart rate",value=None)
 Systolic_blood_pressure = st.number_input("Patient's Systolic blood pressure",value=None)
 Diastolic_blood_pressure = st.number_input("Patient's Diastolic blood pressure",value=None)
 Blood_sugar = st.number_input("Patient's Blood sugar",value=None)
-Ck-MB = st.number_input("Patient's CK-MB",value=None)
+Ck_MB = st.number_input("Patient's CK-MB",value=None)
 Troponin = st.number_input("Patient's Troponin",value=None)
 if st.button('Predict'):
   input_data = np.array([[Age,
@@ -35,7 +35,7 @@ if st.button('Predict'):
                           Systolic_blood_pressure,
                           Diastolic_blood_pressure,
                           Blood_sugar,
-                          Ck-MB,
+                          Ck_MB,
                           Troponin
                         ]])
   prediction = model.predict(input_data) [0]
